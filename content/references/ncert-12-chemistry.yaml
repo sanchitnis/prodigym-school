@@ -1,0 +1,40 @@
+# Layer 1 reference. Chapter list from: NCERT rationalised Class XII contents: verify against the 2026-27 KSEAB syllabus.
+# The PDF itself is listed in library/textbooks.yaml and downloaded by scripts/fetch-textbooks.mjs (not committed).
+id: ref.ncert-12-chemistry
+title: "Chemistry, Textbook for Class XII (Parts I and II), rationalised edition"
+kind: textbook
+publisher: "NCERT (prescribed for 2nd PUC by the Department of School Education, Karnataka)"
+year: 2026
+sourceUrl: https://pue.karnataka.gov.in/167/TEXT%20BOOKS/en
+licence: "© NCERT. Link out only; text not reproduced."
+units:
+  - key: ch01
+    heading: "Part I, Chapter 1: Solutions"
+    text: null
+  - key: ch02
+    heading: "Part I, Chapter 2: Electrochemistry"
+    text: null
+  - key: ch03
+    heading: "Part I, Chapter 3: Chemical Kinetics"
+    text: null
+  - key: ch04
+    heading: "Part I, Chapter 4: The d- and f-Block Elements"
+    text: null
+  - key: ch05
+    heading: "Part I, Chapter 5: Coordination Compounds"
+    text: null
+  - key: ch06
+    heading: "Part II, Chapter 6: Haloalkanes and Haloarenes"
+    text: null
+  - key: ch07
+    heading: "Part II, Chapter 7: Alcohols, Phenols and Ethers"
+    text: null
+  - key: ch08
+    heading: "Part II, Chapter 8: Aldehydes, Ketones and Carboxylic Acids"
+    text: null
+  - key: ch09
+    heading: "Part II, Chapter 9: Amines"
+    text: null
+  - key: ch10
+    heading: "Part II, Chapter 10: Biomolecules"
+    text: null

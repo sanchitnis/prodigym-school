@@ -19,6 +19,10 @@
 5. **Review.** Everything is authored as `draft`. Only faculty mark items `verified`, with
    `reviewedBy` and `reviewedOn`. Learner-facing pages show the status badge.
 6. **Facts come from the reference layer or a cited source.** Mark unknowns as unknown.
+7. **Textbooks are never committed.** They are listed in `library/textbooks.yaml` and downloaded into
+   the git-ignored `library/textbooks/`. Reference units for them keep `text: null`.
+8. **Google Classroom is the LMS.** Do not build features that duplicate Classroom's classes,
+   stream or gradebook. Integrate through the Classroom API (see `docs/specs/google-classroom.md`).
 
 ## Code rules
 
@@ -39,6 +43,9 @@ They live in the hosting provider's environment variables and the Supabase dashb
 stay out of git (except `.env.example`).
 
 ## Pull requests
+
+The owner reviews from a phone. Open every PR body with a two-line summary (what changed, what
+they must do), then details.
 
 One task, one small PR against `main`. The body says what changed, how it was checked, and what the
 owner must do next. Do not merge without the owner's OK.

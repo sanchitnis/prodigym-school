@@ -1,0 +1,49 @@
+# Layer 1 reference. Chapter list from: secondary list (pw.live, careers360), part split unknown: verify against the book.
+# The PDF itself is listed in library/textbooks.yaml and downloaded by scripts/fetch-textbooks.mjs (not committed).
+id: ref.ktbs-sslc-science-en-2026-27
+title: "Science, Class 10, English medium (Parts 1 and 2), 2026-27"
+kind: textbook
+publisher: "Karnataka Textbook Society"
+year: 2026
+sourceUrl: https://textbooks.karnataka.gov.in/textbooks/en
+licence: "© Government of Karnataka (Karnataka Textbook Society). Link out only; text not reproduced."
+units:
+  - key: ch01
+    heading: "Chapter 1: Chemical Reactions and Equations"
+    text: null
+  - key: ch02
+    heading: "Chapter 2: Acids, Bases and Salts"
+    text: null
+  - key: ch03
+    heading: "Chapter 3: Metals and Non-metals"
+    text: null
+  - key: ch04
+    heading: "Chapter 4: Carbon and its Compounds"
+    text: null
+  - key: ch05
+    heading: "Chapter 5: Life Processes"
+    text: null
+  - key: ch06
+    heading: "Chapter 6: Control and Coordination"
+    text: null
+  - key: ch07
+    heading: "Chapter 7: How do Organisms Reproduce?"
+    text: null
+  - key: ch08
+    heading: "Chapter 8: Heredity"
+    text: null
+  - key: ch09
+    heading: "Chapter 9: Light: Reflection and Refraction"
+    text: null
+  - key: ch10
+    heading: "Chapter 10: The Human Eye and the Colourful World"
+    text: null
+  - key: ch11
+    heading: "Chapter 11: Electricity"
+    text: null
+  - key: ch12
+    heading: "Chapter 12: Magnetic Effects of Electric Current"
+    text: null
+  - key: ch13
+    heading: "Chapter 13: Our Environment"
+    text: null

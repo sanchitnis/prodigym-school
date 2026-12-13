@@ -1,0 +1,160 @@
+# Layer 2 syllabus: one topic per textbook chapter.
+# Learning outcomes are empty on purpose: faculty add them from the official KSEAB syllabus and
+# blueprint for 2026-27 (the validator warns until they do). Chapter lists must be checked against
+# the downloaded textbooks before the review status of any note or question is set to verified.
+id: prog.ka-sslc-2026-27
+title: "Karnataka SSLC (Class 10), 2026-27"
+issuer: "Karnataka School Examination and Assessment Board (KSEAB) and Department of School Education, Government of Karnataka"
+sourceUrl: https://kseab.karnataka.gov.in
+courses:
+  - id: sslc-maths
+    title: "Mathematics, Class 10 (SSLC)"
+    grade: "10"
+    subject: Mathematics
+    units:
+      - id: sslc-maths.chapters
+        title: "Chapters"
+        topics:
+          - id: sslc-maths.chapters.real-numbers
+            title: "Real Numbers"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch01"]
+            outcomes: []
+          - id: sslc-maths.chapters.polynomials
+            title: "Polynomials"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch02"]
+            outcomes: []
+          - id: sslc-maths.chapters.pair-of-linear-equations-in-two-variables
+            title: "Pair of Linear Equations in Two Variables"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch03"]
+            outcomes: []
+          - id: sslc-maths.chapters.quadratic-equations
+            title: "Quadratic Equations"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch04"]
+            outcomes: []
+          - id: sslc-maths.chapters.arithmetic-progressions
+            title: "Arithmetic Progressions"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch05"]
+            outcomes: []
+          - id: sslc-maths.chapters.triangles
+            title: "Triangles"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch06"]
+            outcomes: []
+          - id: sslc-maths.chapters.coordinate-geometry
+            title: "Coordinate Geometry"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch07"]
+            outcomes: []
+          - id: sslc-maths.chapters.introduction-to-trigonometry
+            title: "Introduction to Trigonometry"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch08"]
+            outcomes: []
+          - id: sslc-maths.chapters.some-applications-of-trigonometry
+            title: "Some Applications of Trigonometry"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch09"]
+            outcomes: []
+          - id: sslc-maths.chapters.circles
+            title: "Circles"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch10"]
+            outcomes: []
+          - id: sslc-maths.chapters.areas-related-to-circles
+            title: "Areas Related to Circles"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch11"]
+            outcomes: []
+          - id: sslc-maths.chapters.surface-areas-and-volumes
+            title: "Surface Areas and Volumes"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch12"]
+            outcomes: []
+          - id: sslc-maths.chapters.statistics
+            title: "Statistics"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch13"]
+            outcomes: []
+          - id: sslc-maths.chapters.probability
+            title: "Probability"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-maths-en-2026-27#ch14"]
+            outcomes: []
+  - id: sslc-science
+    title: "Science, Class 10 (SSLC)"
+    grade: "10"
+    subject: Science
+    units:
+      - id: sslc-science.chapters
+        title: "Chapters"
+        topics:
+          - id: sslc-science.chapters.chemical-reactions-and-equations
+            title: "Chemical Reactions and Equations"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch01"]
+            outcomes: []
+          - id: sslc-science.chapters.acids-bases-and-salts
+            title: "Acids, Bases and Salts"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch02"]
+            outcomes: []
+          - id: sslc-science.chapters.metals-and-non-metals
+            title: "Metals and Non-metals"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch03"]
+            outcomes: []
+          - id: sslc-science.chapters.carbon-and-its-compounds
+            title: "Carbon and its Compounds"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch04"]
+            outcomes: []
+          - id: sslc-science.chapters.life-processes
+            title: "Life Processes"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch05"]
+            outcomes: []
+          - id: sslc-science.chapters.control-and-coordination
+            title: "Control and Coordination"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch06"]
+            outcomes: []
+          - id: sslc-science.chapters.how-do-organisms-reproduce
+            title: "How do Organisms Reproduce?"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch07"]
+            outcomes: []
+          - id: sslc-science.chapters.heredity
+            title: "Heredity"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch08"]
+            outcomes: []
+          - id: sslc-science.chapters.light-reflection-and-refraction
+            title: "Light: Reflection and Refraction"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch09"]
+            outcomes: []
+          - id: sslc-science.chapters.the-human-eye-and-the-colourful-world
+            title: "The Human Eye and the Colourful World"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch10"]
+            outcomes: []
+          - id: sslc-science.chapters.electricity
+            title: "Electricity"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch11"]
+            outcomes: []
+          - id: sslc-science.chapters.magnetic-effects-of-electric-current
+            title: "Magnetic Effects of Electric Current"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch12"]
+            outcomes: []
+          - id: sslc-science.chapters.our-environment
+            title: "Our Environment"
+            prerequisites: []
+            references: ["ref.ktbs-sslc-science-en-2026-27#ch13"]
+            outcomes: []

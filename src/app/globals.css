@@ -1,6 +1,20 @@
 @import "tailwindcss";
 
+/* Brand tokens: docs/brand/brand-guidelines.md, section 5. */
+:root {
+  --brand-indigo: #2b2f8f;
+  --brand-indigo-light: #4a50c8;
+  --brand-saffron: #f5a524;
+  --brand-saffron-deep: #8a5300;
+  --brand-ink: #1b1f3b;
+  --brand-slate: #5b6178;
+  --brand-paper: #f6f5f1;
+  --brand-success: #1f7a4d;
+  --brand-danger: #b4351f;
+}
+
 body {
-  background: #f8fafc;
-  color: #0f172a;
+  background: var(--brand-paper);
+  color: var(--brand-ink);
+  font-family: "Noto Sans", "Noto Sans Kannada", system-ui, sans-serif;
 }

@@ -4,6 +4,13 @@ A platform for AI-native schools. It helps **students** learn, helps **faculty**
 course content in good shape, and runs the **school office** (classes, timetable, attendance,
 assignments) on the same data.
 
+**First programs:** Karnataka State Board.
+- Class 10 (SSLC): Mathematics and Science.
+- 2nd PUC: Physics, Chemistry, Mathematics and Biology.
+
+Google Classroom stays the school's LMS: Prodigym signs people in with Google, syncs classes, and
+posts work and grades through the Classroom API. Start with [docs/intent.md](docs/intent.md).
+
 ## The idea in one picture
 
 ```text
@@ -50,6 +57,7 @@ as `.env.local`.
 | `src/app/` | Next.js App Router pages: learn, practice, faculty, operations |
 | `src/app/api/` | Server routes (answer grading keeps answer keys off the browser) |
 | `supabase/migrations/` | Operations schema with row-level security |
+| `library/textbooks.yaml` | Official textbook PDFs; `npm run textbooks` downloads them (not committed) |
 | `tests/` | Unit tests (`node:test`) |
 | `docs/` | Architecture, roadmap, decisions |
 

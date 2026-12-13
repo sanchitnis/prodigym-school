@@ -1,0 +1,300 @@
+# Layer 2 syllabus: one topic per textbook chapter.
+# Learning outcomes are empty on purpose: faculty add them from the official KSEAB syllabus and
+# blueprint for 2026-27 (the validator warns until they do). Chapter lists must be checked against
+# the downloaded textbooks before the review status of any note or question is set to verified.
+id: prog.ka-2puc-science-2026-27
+title: "Karnataka 2nd PUC Science (Class 12), 2026-27"
+issuer: "Karnataka School Examination and Assessment Board (KSEAB) and Department of School Education (Pre-University), Government of Karnataka"
+sourceUrl: https://pue.karnataka.gov.in/167/TEXT%20BOOKS/en
+courses:
+  - id: puc2-physics
+    title: "Physics, 2nd PUC"
+    grade: "12"
+    subject: Physics
+    units:
+      - id: puc2-physics.part-i
+        title: "Part I"
+        topics:
+          - id: puc2-physics.part-i.electric-charges-and-fields
+            title: "Electric Charges and Fields"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch01"]
+            outcomes: []
+          - id: puc2-physics.part-i.electrostatic-potential-and-capacitance
+            title: "Electrostatic Potential and Capacitance"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch02"]
+            outcomes: []
+          - id: puc2-physics.part-i.current-electricity
+            title: "Current Electricity"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch03"]
+            outcomes: []
+          - id: puc2-physics.part-i.moving-charges-and-magnetism
+            title: "Moving Charges and Magnetism"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch04"]
+            outcomes: []
+          - id: puc2-physics.part-i.magnetism-and-matter
+            title: "Magnetism and Matter"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch05"]
+            outcomes: []
+          - id: puc2-physics.part-i.electromagnetic-induction
+            title: "Electromagnetic Induction"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch06"]
+            outcomes: []
+          - id: puc2-physics.part-i.alternating-current
+            title: "Alternating Current"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch07"]
+            outcomes: []
+          - id: puc2-physics.part-i.electromagnetic-waves
+            title: "Electromagnetic Waves"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch08"]
+            outcomes: []
+      - id: puc2-physics.part-ii
+        title: "Part II"
+        topics:
+          - id: puc2-physics.part-ii.ray-optics-and-optical-instruments
+            title: "Ray Optics and Optical Instruments"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch09"]
+            outcomes: []
+          - id: puc2-physics.part-ii.wave-optics
+            title: "Wave Optics"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch10"]
+            outcomes: []
+          - id: puc2-physics.part-ii.dual-nature-of-radiation-and-matter
+            title: "Dual Nature of Radiation and Matter"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch11"]
+            outcomes: []
+          - id: puc2-physics.part-ii.atoms
+            title: "Atoms"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch12"]
+            outcomes: []
+          - id: puc2-physics.part-ii.nuclei
+            title: "Nuclei"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch13"]
+            outcomes: []
+          - id: puc2-physics.part-ii.semiconductor-electronics-materials-devices-and-simple-circuits
+            title: "Semiconductor Electronics: Materials, Devices and Simple Circuits"
+            prerequisites: []
+            references: ["ref.ncert-12-physics#ch14"]
+            outcomes: []
+  - id: puc2-chemistry
+    title: "Chemistry, 2nd PUC"
+    grade: "12"
+    subject: Chemistry
+    units:
+      - id: puc2-chemistry.part-i
+        title: "Part I"
+        topics:
+          - id: puc2-chemistry.part-i.solutions
+            title: "Solutions"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch01"]
+            outcomes: []
+          - id: puc2-chemistry.part-i.electrochemistry
+            title: "Electrochemistry"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch02"]
+            outcomes: []
+          - id: puc2-chemistry.part-i.chemical-kinetics
+            title: "Chemical Kinetics"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch03"]
+            outcomes: []
+          - id: puc2-chemistry.part-i.the-d-and-f-block-elements
+            title: "The d- and f-Block Elements"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch04"]
+            outcomes: []
+          - id: puc2-chemistry.part-i.coordination-compounds
+            title: "Coordination Compounds"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch05"]
+            outcomes: []
+      - id: puc2-chemistry.part-ii
+        title: "Part II"
+        topics:
+          - id: puc2-chemistry.part-ii.haloalkanes-and-haloarenes
+            title: "Haloalkanes and Haloarenes"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch06"]
+            outcomes: []
+          - id: puc2-chemistry.part-ii.alcohols-phenols-and-ethers
+            title: "Alcohols, Phenols and Ethers"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch07"]
+            outcomes: []
+          - id: puc2-chemistry.part-ii.aldehydes-ketones-and-carboxylic-acids
+            title: "Aldehydes, Ketones and Carboxylic Acids"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch08"]
+            outcomes: []
+          - id: puc2-chemistry.part-ii.amines
+            title: "Amines"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch09"]
+            outcomes: []
+          - id: puc2-chemistry.part-ii.biomolecules
+            title: "Biomolecules"
+            prerequisites: []
+            references: ["ref.ncert-12-chemistry#ch10"]
+            outcomes: []
+  - id: puc2-maths
+    title: "Mathematics, 2nd PUC"
+    grade: "12"
+    subject: Mathematics
+    units:
+      - id: puc2-maths.part-i
+        title: "Part I"
+        topics:
+          - id: puc2-maths.part-i.relations-and-functions
+            title: "Relations and Functions"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch01"]
+            outcomes: []
+          - id: puc2-maths.part-i.inverse-trigonometric-functions
+            title: "Inverse Trigonometric Functions"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch02"]
+            outcomes: []
+          - id: puc2-maths.part-i.matrices
+            title: "Matrices"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch03"]
+            outcomes: []
+          - id: puc2-maths.part-i.determinants
+            title: "Determinants"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch04"]
+            outcomes: []
+          - id: puc2-maths.part-i.continuity-and-differentiability
+            title: "Continuity and Differentiability"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch05"]
+            outcomes: []
+          - id: puc2-maths.part-i.application-of-derivatives
+            title: "Application of Derivatives"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch06"]
+            outcomes: []
+      - id: puc2-maths.part-ii
+        title: "Part II"
+        topics:
+          - id: puc2-maths.part-ii.integrals
+            title: "Integrals"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch07"]
+            outcomes: []
+          - id: puc2-maths.part-ii.application-of-integrals
+            title: "Application of Integrals"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch08"]
+            outcomes: []
+          - id: puc2-maths.part-ii.differential-equations
+            title: "Differential Equations"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch09"]
+            outcomes: []
+          - id: puc2-maths.part-ii.vector-algebra
+            title: "Vector Algebra"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch10"]
+            outcomes: []
+          - id: puc2-maths.part-ii.three-dimensional-geometry
+            title: "Three Dimensional Geometry"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch11"]
+            outcomes: []
+          - id: puc2-maths.part-ii.linear-programming
+            title: "Linear Programming"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch12"]
+            outcomes: []
+          - id: puc2-maths.part-ii.probability
+            title: "Probability"
+            prerequisites: []
+            references: ["ref.ncert-12-maths#ch13"]
+            outcomes: []
+  - id: puc2-biology
+    title: "Biology, 2nd PUC"
+    grade: "12"
+    subject: Biology
+    units:
+      - id: puc2-biology.chapters
+        title: "Chapters"
+        topics:
+          - id: puc2-biology.chapters.sexual-reproduction-in-flowering-plants
+            title: "Sexual Reproduction in Flowering Plants"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch01"]
+            outcomes: []
+          - id: puc2-biology.chapters.human-reproduction
+            title: "Human Reproduction"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch02"]
+            outcomes: []
+          - id: puc2-biology.chapters.reproductive-health
+            title: "Reproductive Health"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch03"]
+            outcomes: []
+          - id: puc2-biology.chapters.principles-of-inheritance-and-variation
+            title: "Principles of Inheritance and Variation"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch04"]
+            outcomes: []
+          - id: puc2-biology.chapters.molecular-basis-of-inheritance
+            title: "Molecular Basis of Inheritance"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch05"]
+            outcomes: []
+          - id: puc2-biology.chapters.evolution
+            title: "Evolution"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch06"]
+            outcomes: []
+          - id: puc2-biology.chapters.human-health-and-disease
+            title: "Human Health and Disease"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch07"]
+            outcomes: []
+          - id: puc2-biology.chapters.microbes-in-human-welfare
+            title: "Microbes in Human Welfare"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch08"]
+            outcomes: []
+          - id: puc2-biology.chapters.biotechnology-principles-and-processes
+            title: "Biotechnology: Principles and Processes"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch09"]
+            outcomes: []
+          - id: puc2-biology.chapters.biotechnology-and-its-applications
+            title: "Biotechnology and its Applications"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch10"]
+            outcomes: []
+          - id: puc2-biology.chapters.organisms-and-populations
+            title: "Organisms and Populations"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch11"]
+            outcomes: []
+          - id: puc2-biology.chapters.ecosystem
+            title: "Ecosystem"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch12"]
+            outcomes: []
+          - id: puc2-biology.chapters.biodiversity-and-conservation
+            title: "Biodiversity and Conservation"
+            prerequisites: []
+            references: ["ref.ncert-12-biology#ch13"]
+            outcomes: []

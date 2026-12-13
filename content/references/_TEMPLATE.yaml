@@ -1,0 +1,16 @@
+# Copy to <short-name>.yaml. Files starting with "_" are ignored by the loader.
+id: ref.publisher-subject-grade-edition   # stable, never reused
+title: ""
+kind: textbook          # textbook | primary-text | standard | statute | dataset | article | other
+authors: []
+edition: ""
+publisher: ""
+year: 2026
+sourceUrl: ""           # where a reviewer can check the text
+licence: "All rights reserved: link out only"   # store text only if the licence allows it
+# supersededBy: ref.newer-edition               # set when a revised edition replaces this one
+units:
+  - key: "1.2"           # chapter / section / clause / table number as printed
+    heading: ""
+    text: null           # null = we do not reproduce the text; the app links to sourceUrl
+    # formerly: "1.3"    # the same unit's key in the superseded edition

@@ -1,0 +1,90 @@
+# Layer 4: question bank. Each item names the outcomes it assesses, the notes that teach it,
+# and the reference units that settle the answer.
+id: qb.math-8.geometry
+title: Grade 8 geometry practice
+questions:
+  - id: q.math-8.right-triangles.001
+    type: mcq
+    outcomes: [math-8.geometry.right-triangles.lo1]
+    notes: [note.math.pythagoras-theorem]
+    references: ["ref.euclid-elements-heath#I.Def.10"]
+    difficulty: 1
+    stem: In a right-angled triangle, which side is the hypotenuse?
+    options:
+      - The shortest side
+      - The side opposite the right angle
+      - Either side that forms the right angle
+      - The side drawn horizontally
+    answer: 1
+    explanation: >-
+      The hypotenuse is the side opposite (subtending) the right angle, and it is always the
+      longest side. The two sides that form the right angle are the legs.
+    origin: original
+    review: { status: draft }
+
+  - id: q.math-8.pythagoras.001
+    type: mcq
+    outcomes: [math-8.geometry.pythagoras.lo2]
+    notes: [note.math.pythagoras-theorem]
+    references: ["ref.euclid-elements-heath#I.47"]
+    difficulty: 1
+    stem: The legs of a right-angled triangle are 6 cm and 8 cm. How long is the hypotenuse?
+    options: ["14 cm", "10 cm", "12 cm", "48 cm"]
+    answer: 1
+    explanation: >-
+      6² + 8² = 36 + 64 = 100, and √100 = 10. 14 cm comes from adding the sides instead of their
+      squares.
+    origin: original
+    review: { status: draft }
+
+  - id: q.math-8.pythagoras.002
+    type: mcq
+    outcomes: [math-8.geometry.pythagoras.lo2]
+    notes: [note.math.pythagoras-theorem]
+    references: ["ref.euclid-elements-heath#I.47"]
+    difficulty: 2
+    stem: >-
+      A 13 m ladder leans against a wall with its foot 5 m from the wall. How high up the wall
+      does it reach?
+    options: ["8 m", "12 m", "18 m", "√194 m"]
+    answer: 1
+    explanation: >-
+      The ladder is the hypotenuse: h² = 13² − 5² = 169 − 25 = 144, so h = 12 m. √194 m comes
+      from adding the squares, as if the ladder were a leg.
+    origin: original
+    review: { status: draft }
+
+  - id: q.math-8.pythagoras.003
+    type: mcq
+    outcomes: [math-8.geometry.pythagoras.lo3]
+    notes: [note.math.pythagoras-theorem]
+    references: ["ref.euclid-elements-heath#I.48"]
+    difficulty: 2
+    stem: Which set of side lengths makes a right-angled triangle?
+    options: ["2, 3, 4", "4, 5, 6", "7, 24, 25", "5, 5, 8"]
+    answer: 2
+    explanation: >-
+      7² + 24² = 49 + 576 = 625 = 25², so by the converse the triangle is right-angled. For
+      2, 3, 4: 4 + 9 = 13, not 16.
+    origin: original
+    review: { status: draft }
+
+  - id: q.math-8.pythagoras.004
+    type: short
+    outcomes: [math-8.geometry.pythagoras.lo1, math-8.geometry.pythagoras.lo3]
+    notes: [note.math.pythagoras-theorem]
+    references: ["ref.euclid-elements-heath#I.47", "ref.euclid-elements-heath#I.48"]
+    difficulty: 2
+    marks: 3
+    stem: >-
+      State the Pythagorean theorem. Then decide, with working, whether a triangle with sides
+      9 cm, 12 cm and 15 cm is right-angled.
+    rubric:
+      - { point: "Correct statement naming the hypotenuse as the side opposite the right angle", marks: 1 }
+      - { point: "Computes 81 + 144 = 225 and 15² = 225", marks: 1 }
+      - { point: "Concludes the triangle is right-angled, citing the converse", marks: 1 }
+    explanation: >-
+      9² + 12² = 81 + 144 = 225 = 15², so by the converse the angle between the 9 cm and 12 cm
+      sides is a right angle.
+    origin: original
+    review: { status: draft }

@@ -1,0 +1,22 @@
+id: prog.<issuer>-<level>
+title: ""
+issuer: ""            # board, university or the school itself
+sourceUrl: ""         # the official syllabus document
+courses:
+  - id: <subject>-<grade>
+    title: ""
+    grade: ""
+    subject: ""
+    units:
+      - id: <course-id>.<unit>
+        title: ""
+        topics:
+          - id: <unit-id>.<topic>
+            title: ""
+            prerequisites: []     # topic IDs
+            references: []        # "ref.<id>#<unit-key>" that define the scope
+            hours: 0
+            outcomes:
+              - id: <topic-id>.lo1
+                statement: ""
+                bloom: understand   # remember | understand | apply | analyse | evaluate | create

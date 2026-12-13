@@ -1,0 +1,29 @@
+# Layer 1: reference. One source document, split into citable units.
+# Unit text is stored only because this translation is in the public domain.
+id: ref.euclid-elements-heath
+title: "The Thirteen Books of Euclid's Elements, Book I"
+kind: primary-text
+authors: ["Euclid", "T. L. Heath (translator)"]
+edition: "1st English edition of the Heath translation"
+publisher: Cambridge University Press
+year: 1908
+sourceUrl: https://www.gutenberg.org/ebooks/21076
+licence: Public domain
+units:
+  - key: I.Def.10
+    heading: "Book I, Definition 10: right angle and perpendicular"
+    text: >-
+      When a straight line set up on a straight line makes the adjacent angles equal to one
+      another, each of the equal angles is right, and the straight line standing on the other
+      is called a perpendicular to that on which it stands.
+  - key: I.47
+    heading: "Book I, Proposition 47"
+    text: >-
+      In right-angled triangles the square on the side subtending the right angle is equal to
+      the squares on the sides containing the right angle.
+  - key: I.48
+    heading: "Book I, Proposition 48 (converse of I.47)"
+    text: >-
+      If in a triangle the square on one of the sides be equal to the squares on the remaining
+      two sides of the triangle, the angle contained by the remaining two sides of the triangle
+      is right.

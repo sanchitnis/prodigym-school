@@ -1,0 +1,39 @@
+# Layer 2: syllabus. Program > course > unit > topic > learning outcome.
+# This sample program is illustrative. Replace it with your board's or school's official curriculum
+# and put the official document's link in sourceUrl.
+id: prog.sample-middle-school
+title: Sample middle-school program
+issuer: Sample (replace with your board or school)
+courses:
+  - id: math-8
+    title: Mathematics, Grade 8
+    grade: "8"
+    subject: Mathematics
+    units:
+      - id: math-8.geometry
+        title: Geometry
+        topics:
+          - id: math-8.geometry.right-triangles
+            title: Right angles and right-angled triangles
+            prerequisites: []
+            references: ["ref.euclid-elements-heath#I.Def.10"]
+            hours: 2
+            outcomes:
+              - id: math-8.geometry.right-triangles.lo1
+                statement: Identify the right angle, the legs and the hypotenuse of a right-angled triangle.
+                bloom: remember
+          - id: math-8.geometry.pythagoras
+            title: The Pythagorean theorem and its converse
+            prerequisites: [math-8.geometry.right-triangles]
+            references: ["ref.euclid-elements-heath#I.47", "ref.euclid-elements-heath#I.48"]
+            hours: 5
+            outcomes:
+              - id: math-8.geometry.pythagoras.lo1
+                statement: State the Pythagorean theorem for a right-angled triangle.
+                bloom: remember
+              - id: math-8.geometry.pythagoras.lo2
+                statement: Find an unknown side of a right-angled triangle from the other two sides.
+                bloom: apply
+              - id: math-8.geometry.pythagoras.lo3
+                statement: Use the converse to decide whether a triangle with given sides is right-angled.
+                bloom: analyse

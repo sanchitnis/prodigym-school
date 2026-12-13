@@ -1,0 +1,17 @@
+id: qb.<course>.<unit>
+title: ""
+questions:
+  - id: q.<course>.<topic>.001
+    type: mcq                 # mcq | short | long
+    outcomes: []              # at least one outcome ID
+    notes: []                 # notes that teach this
+    references: []            # "ref.<id>#<unit-key>" that settle the answer
+    difficulty: 1             # 1 easy, 2 medium, 3 hard
+    stem: ""
+    options: []               # mcq only
+    answer: 0                 # mcq only: index into options
+    # marks: 3                # short/long only
+    # rubric: [{ point: "", marks: 1 }]   # short/long only; marks must add up
+    explanation: ""
+    origin: original          # never copy a copyrighted paper verbatim
+    review: { status: draft }

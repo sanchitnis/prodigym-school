@@ -1,0 +1,72 @@
+# Official textbooks for the first two programs. The PDFs are NOT committed: they are copyright
+# (Government of Karnataka / NCERT). `npm run textbooks` downloads them into library/textbooks/
+# (git-ignored) and records each file's SHA-256 in library/textbooks.lock.json, which is committed,
+# so everyone can confirm they have the same edition.
+#
+# url: a direct PDF link on the official site. null means "not confirmed yet": the script then
+# lists the PDF links on listingPage whose address matches `match`, so a person can pick one.
+#
+# Network: the download needs textbooks.karnataka.gov.in and pue.karnataka.gov.in.
+
+ktbsListing: &ktbs https://textbooks.karnataka.gov.in/textbooks/en
+pueListing: &pue https://pue.karnataka.gov.in/167/TEXT%20BOOKS/en
+
+books:
+  # Class 10 (SSLC), Karnataka Textbook Society, English medium, 2026-27
+  - id: sslc-maths-en-part1
+    reference: ref.ktbs-sslc-maths-en-2026-27
+    listingPage: *ktbs
+    match: "10th.*Maths.*Part.*1"
+    url: "https://textbooks.karnataka.gov.in/uploads/Karnataka_Textbook_Society/2026-27%20TEXTBOOKS/10th%20STD/ENGLISH%20MEDIUM%20TEXTBOOKS/10th%20English%20Maths%20Part%20-%201%202026-27.pdf"
+  - id: sslc-maths-en-part2
+    reference: ref.ktbs-sslc-maths-en-2026-27
+    listingPage: *ktbs
+    match: "10th.*Maths.*Part.*2"
+    url: "https://textbooks.karnataka.gov.in/uploads/Karnataka_Textbook_Society/2026-27%20TEXTBOOKS/10th%20STD/ENGLISH%20MEDIUM%20TEXTBOOKS/10th%20English%20Maths%20Part%20-%202%202026-27.pdf"
+  - id: sslc-science-en-part1
+    reference: ref.ktbs-sslc-science-en-2026-27
+    listingPage: *ktbs
+    match: "10th.*Science.*Part.*1"
+    url: "https://textbooks.karnataka.gov.in/uploads/Karnataka_Textbook_Society/2026-27%20TEXTBOOKS/10th%20STD/ENGLISH%20MEDIUM%20TEXTBOOKS/10th%20English%20Science%20Part%20-%201%202026-27.pdf"
+  - id: sslc-science-en-part2
+    reference: ref.ktbs-sslc-science-en-2026-27
+    listingPage: *ktbs
+    match: "10th.*Science.*Part.*2"
+    url: "https://textbooks.karnataka.gov.in/uploads/Karnataka_Textbook_Society/2026-27%20TEXTBOOKS/10th%20STD/ENGLISH%20MEDIUM%20TEXTBOOKS/10th%20English%20Science%20Part%20-2%202026-27.pdf"
+
+  # 2nd PUC (Class 12) science, NCERT books published by the Department of School Education (Pre-University)
+  - id: puc2-physics-part1
+    reference: ref.ncert-12-physics
+    listingPage: *pue
+    match: "2nd.*Physics.*Part.*1"
+    url: "https://pue.karnataka.gov.in/storage/pdf-files/122ndPhysicsPart-1.pdf"
+  - id: puc2-physics-part2
+    reference: ref.ncert-12-physics
+    listingPage: *pue
+    match: "2nd.*Physics.*Part.*2"
+    url: null
+  - id: puc2-chemistry-part1
+    reference: ref.ncert-12-chemistry
+    listingPage: *pue
+    match: "2nd.*Chemistry.*Part.*1"
+    url: "https://pue.karnataka.gov.in/storage/pdf-files/142ndChemistryPart-1.pdf"
+  - id: puc2-chemistry-part2
+    reference: ref.ncert-12-chemistry
+    listingPage: *pue
+    match: "2nd.*Chemistry.*Part.*2"
+    url: null
+  - id: puc2-maths-part1
+    reference: ref.ncert-12-maths
+    listingPage: *pue
+    match: "2nd.*Math.*Part.*(1|I)"
+    url: "https://pue.karnataka.gov.in/storage/pdf-files/162ndPUMathematicsPart-IPDF.pdf"
+  - id: puc2-maths-part2
+    reference: ref.ncert-12-maths
+    listingPage: *pue
+    match: "2nd.*Math.*Part.*(2|II)"
+    url: null
+  - id: puc2-biology
+    reference: ref.ncert-12-biology
+    listingPage: *pue
+    match: "2nd.*Biology"
+    url: null

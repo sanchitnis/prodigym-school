@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Prodigym School">
+  <rect width="64" height="64" rx="14" fill="#2B2F8F"/>
+  <!-- An open book whose spine rises into a step: learning that builds on itself. -->
+  <path d="M12 44c7-3 13-3 20 0V20c-7-3-13-3-20 0z" fill="#FFFFFF"/>
+  <path d="M32 44c7-3 13-3 20 0V20c-7-3-13-3-20 0z" fill="#FFFFFF" opacity=".85"/>
+  <path d="M32 12l6 6h-4v8h-4v-8h-4z" fill="#F5A524"/>
+</svg>

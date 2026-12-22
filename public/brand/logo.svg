@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Prodigym School">
+  <rect width="64" height="64" rx="14" fill="#2B2F8F"/>
+  <path d="M12 44c7-3 13-3 20 0V20c-7-3-13-3-20 0z" fill="#FFFFFF"/>
+  <path d="M32 44c7-3 13-3 20 0V20c-7-3-13-3-20 0z" fill="#FFFFFF" opacity=".85"/>
+  <path d="M32 12l6 6h-4v8h-4v-8h-4z" fill="#F5A524"/>
+  <text x="78" y="30" font-family="'Noto Sans', Arial, sans-serif" font-size="24" font-weight="700" fill="#1B1F3B">Prodigym</text>
+  <text x="78" y="54" font-family="'Noto Sans', Arial, sans-serif" font-size="18" font-weight="500" fill="#2B2F8F" letter-spacing="3">SCHOOL</text>
+</svg>

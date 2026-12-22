@@ -61,7 +61,7 @@ export function validateCorpus(corpus: Corpus): Issue[] {
           for (const p of topic.prerequisites ?? []) {
             if (!index.topics.has(p)) error(topic.id, `unknown prerequisite topic "${p}"`);
           }
-          if (!topic.outcomes?.length) error(topic.id, "topic has no learning outcomes");
+          if (!topic.outcomes?.length) warn(topic.id, "topic has no learning outcomes yet");
           for (const o of topic.outcomes ?? []) {
             unique(o.id, "outcome");
             if (!o.id.startsWith(`${topic.id}.`)) error(o.id, `outcome ID must start with its topic ID "${topic.id}."`);

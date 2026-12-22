@@ -1,0 +1,145 @@
+# Maharashtra State Board maths pilot: one chapter per class, taught with the G.R.A.S.P. method.
+# Outcomes are drafts written for the pilot; faculty check them against the official learning outcomes.
+id: prog.mh-maths-pilot
+title: "Maharashtra State Board maths pilot, Classes 5 to 10"
+issuer: "Maharashtra State Board (textbooks by Balbharati)"
+sourceUrl: https://books.ebalbharati.in
+courses:
+  - id: mh-5-maths
+    title: "Mathematics, Class 5 (Maharashtra)"
+    grade: "5"
+    subject: Mathematics
+    method: grasp
+    units:
+      - id: mh-5-maths.ch05
+        title: "Chapter 5"
+        topics:
+          - id: mh-5-maths.ch05.fractions
+            title: "Fractions"
+            prerequisites: []
+            references: ["ref.balbharati-std5-maths-en#ch05"]
+            outcomes:
+              - id: mh-5-maths.ch05.fractions.lo1
+                bloom: understand
+                statement: "Show that two fractions with different numbers can be the same amount"
+              - id: mh-5-maths.ch05.fractions.lo2
+                bloom: apply
+                statement: "Compare fractions"
+              - id: mh-5-maths.ch05.fractions.lo3
+                bloom: apply
+                statement: "Add and subtract fractions"
+  - id: mh-6-maths
+    title: "Mathematics, Class 6 (Maharashtra)"
+    grade: "6"
+    subject: Mathematics
+    method: grasp
+    units:
+      - id: mh-6-maths.ch07
+        title: "Chapter 7"
+        topics:
+          - id: mh-6-maths.ch07.ratio
+            title: "Ratio and Proportion"
+            prerequisites: []
+            references: ["ref.balbharati-std6-maths-en#ch07"]
+            outcomes:
+              - id: mh-6-maths.ch07.ratio.lo1
+                bloom: understand
+                statement: "Explain a ratio as a comparison of two quantities"
+              - id: mh-6-maths.ch07.ratio.lo2
+                bloom: apply
+                statement: "Write a ratio in its simplest form"
+              - id: mh-6-maths.ch07.ratio.lo3
+                bloom: apply
+                statement: "Use ratio to scale a quantity up or down"
+  - id: mh-7-maths
+    title: "Mathematics, Class 7 (Maharashtra)"
+    grade: "7"
+    subject: Mathematics
+    method: grasp
+    units:
+      - id: mh-7-maths.ch12
+        title: "Chapter 12"
+        topics:
+          - id: mh-7-maths.ch12.perimeter-and-area
+            title: "Perimeter and Area"
+            prerequisites: []
+            references: ["ref.balbharati-std7-maths-en#ch12"]
+            outcomes:
+              - id: mh-7-maths.ch12.perimeter-and-area.lo1
+                bloom: understand
+                statement: "Tell perimeter and area apart"
+              - id: mh-7-maths.ch12.perimeter-and-area.lo2
+                bloom: apply
+                statement: "Find the perimeter of squares and rectangles"
+              - id: mh-7-maths.ch12.perimeter-and-area.lo3
+                bloom: apply
+                statement: "Find the area of rectangles and paths"
+  - id: mh-8-maths
+    title: "Mathematics, Class 8 (Maharashtra)"
+    grade: "8"
+    subject: Mathematics
+    method: grasp
+    units:
+      - id: mh-8-maths.ch09
+        title: "Chapter 9"
+        topics:
+          - id: mh-8-maths.ch09.discount
+            title: "Discount and Commission"
+            prerequisites: []
+            references: ["ref.balbharati-std8-maths-en#ch09"]
+            outcomes:
+              - id: mh-8-maths.ch09.discount.lo1
+                bloom: understand
+                statement: "Explain marked price, discount and selling price"
+              - id: mh-8-maths.ch09.discount.lo2
+                bloom: apply
+                statement: "Find discount and selling price"
+              - id: mh-8-maths.ch09.discount.lo3
+                bloom: apply
+                statement: "Find commission on a sale"
+  - id: mh-9-maths
+    title: "Mathematics, Class 9 (Maharashtra)"
+    grade: "9"
+    subject: Mathematics
+    method: grasp
+    units:
+      - id: mh-9-maths.ch05
+        title: "Chapter 5"
+        topics:
+          - id: mh-9-maths.ch05.linear-equations
+            title: "Linear Equations in Two Variables"
+            prerequisites: []
+            references: ["ref.balbharati-std9-maths-en#ch05"]
+            outcomes:
+              - id: mh-9-maths.ch05.linear-equations.lo1
+                bloom: understand
+                statement: "Explain why one equation in two variables has many solutions"
+              - id: mh-9-maths.ch05.linear-equations.lo2
+                bloom: apply
+                statement: "Solve a pair of simultaneous equations"
+              - id: mh-9-maths.ch05.linear-equations.lo3
+                bloom: analyse
+                statement: "Turn a situation into a pair of equations"
+  - id: mh-10-maths
+    title: "Mathematics, Class 10 (Maharashtra)"
+    grade: "10"
+    subject: Mathematics
+    method: grasp
+    units:
+      - id: mh-10-maths.ch03
+        title: "Chapter 3"
+        topics:
+          - id: mh-10-maths.ch03.arithmetic-progression
+            title: "Arithmetic Progression"
+            prerequisites: []
+            references: ["ref.balbharati-std10-maths-en#ch03"]
+            outcomes:
+              - id: mh-10-maths.ch03.arithmetic-progression.lo1
+                bloom: understand
+                statement: "Recognise an arithmetic progression and its common difference"
+              - id: mh-10-maths.ch03.arithmetic-progression.lo2
+                bloom: apply
+                statement: "Find the nth term"
+              - id: mh-10-maths.ch03.arithmetic-progression.lo3
+                bloom: apply
+                statement: "Find the sum of the first n terms"

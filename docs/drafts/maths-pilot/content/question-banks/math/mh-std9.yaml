@@ -1,0 +1,135 @@
+id: qb.mh-9-maths
+title: "Class 9: Linear Equations in Two Variables"
+questions:
+  - id: q.mh-9-maths.linear-equations.001
+    type: mcq
+    kind: compute
+    outcomes: [mh-9-maths.ch05.linear-equations.lo1]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 1
+    stem: "Which pair is a solution of x + y = 10?"
+    options: ["(7, 4)", "(6, 4)", "(5, 6)", "(10, 1)"]
+    answer: 1
+    explanation: "6 + 4 = 10."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.002
+    type: mcq
+    kind: compute
+    outcomes: [mh-9-maths.ch05.linear-equations.lo2]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 2
+    stem: "x + y = 12 and x − y = 4. What is x?"
+    options: ["4", "8", "16", "6"]
+    answer: 1
+    explanation: "Adding gives 2x = 16."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.003
+    type: mcq
+    kind: compute
+    outcomes: [mh-9-maths.ch05.linear-equations.lo2]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 3
+    stem: "2x + y = 11 and x + y = 7. What is (x, y)?"
+    options: ["(4, 3)", "(3, 4)", "(5, 1)", "(2, 5)"]
+    answer: 0
+    explanation: "Subtracting gives x = 4, then y = 3."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.004
+    type: mcq
+    kind: why
+    outcomes: [mh-9-maths.ch05.linear-equations.lo1]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 1
+    stem: "How many solutions does x + y = 10 have if x and y can be any numbers?"
+    options: ["Exactly one", "Exactly eleven", "Endlessly many", "None"]
+    answer: 2
+    explanation: "For every x there is a y = 10 − x."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.005
+    type: mcq
+    kind: why
+    outcomes: [mh-9-maths.ch05.linear-equations.lo2]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 2
+    stem: "Why can we subtract one equation from another?"
+    options: ["Equal amounts taken from equal amounts leave equal amounts", "It always removes both variables", "It is only a trick with no reason", "Subtraction is easier than addition"]
+    answer: 0
+    explanation: "Both sides of the second equation have the same value."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.006
+    type: mcq
+    kind: why
+    outcomes: [mh-9-maths.ch05.linear-equations.lo2]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 3
+    stem: "Why do x + y = 5 and x + y = 7 have no common solution?"
+    options: ["One sum cannot be 5 and 7 at the same time", "5 and 7 are odd", "They have endlessly many", "x must be zero"]
+    answer: 0
+    explanation: "The two facts contradict each other."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.007
+    type: mcq
+    kind: transfer
+    outcomes: [mh-9-maths.ch05.linear-equations.lo3]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 2
+    stem: "Two numbers add to 25 and differ by 7. Which pair of equations says this?"
+    options: ["x + y = 25, x − y = 7", "x + y = 7, x − y = 25", "x + 25 = y, y = 7", "xy = 25, x + y = 7"]
+    answer: 0
+    explanation: "Sum is x + y; difference is x − y."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.008
+    type: mcq
+    kind: transfer
+    outcomes: [mh-9-maths.ch05.linear-equations.lo3]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 3
+    stem: "A cloth bag has ₹5 and ₹10 coins, 12 coins worth ₹90. How many ₹10 coins are there?"
+    options: ["6", "9", "3", "8"]
+    answer: 0
+    explanation: "f + t = 12 and 5f + 10t = 90 give t = 6."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.009
+    type: mcq
+    kind: compute
+    partnerCheck: true
+    outcomes: [mh-9-maths.ch05.linear-equations.lo2]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 2
+    stem: "x + 2y = 9 and x + y = 6. What is y?"
+    options: ["2", "3", "4", "6"]
+    answer: 1
+    explanation: "Subtracting gives y = 3."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-9-maths.linear-equations.010
+    type: mcq
+    kind: transfer
+    partnerCheck: true
+    outcomes: [mh-9-maths.ch05.linear-equations.lo3]
+    notes: [note.math.mh9-linear-equations]
+    references: ["ref.balbharati-std9-maths-en#ch05"]
+    difficulty: 3
+    stem: "3 pens and 2 pencils cost ₹36. 1 pen and 2 pencils cost ₹16. What does a pen cost?"
+    options: ["₹10", "₹3", "₹12", "₹8"]
+    answer: 0
+    explanation: "Subtracting gives 2 pens = ₹20."
+    origin: original
+    review: { status: draft }

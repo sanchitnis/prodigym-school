@@ -1,0 +1,135 @@
+id: qb.mh-10-maths
+title: "Class 10: Arithmetic Progression"
+questions:
+  - id: q.mh-10-maths.arithmetic-progression.001
+    type: mcq
+    kind: compute
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo1]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 1
+    stem: "What is the common difference of 7, 12, 17, 22?"
+    options: ["7", "5", "4", "12"]
+    answer: 1
+    explanation: "Each term is 5 more than the one before."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.002
+    type: mcq
+    kind: compute
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo2]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 2
+    stem: "What is the 10th term of 3, 7, 11, …?"
+    options: ["43", "39", "40", "33"]
+    answer: 1
+    explanation: "3 + 9 × 4 = 39."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.003
+    type: mcq
+    kind: compute
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo3]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 2
+    stem: "What is the sum of the first 10 natural numbers?"
+    options: ["45", "55", "50", "100"]
+    answer: 1
+    explanation: "10/2 × (1 + 10) = 55."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.004
+    type: mcq
+    kind: why
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo1]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 1
+    stem: "Why is 2, 4, 8, 16 not an arithmetic progression?"
+    options: ["The differences 2, 4, 8 are not the same", "All terms are even", "It has only four terms", "It is one"]
+    answer: 0
+    explanation: "An A.P. needs one fixed difference."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.005
+    type: mcq
+    kind: why
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo2]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 2
+    stem: "Why does the nth term use (n − 1)d?"
+    options: ["The first term has had no step added", "d is always 1 less than n", "To make the answer smaller", "n counts from zero"]
+    answer: 0
+    explanation: "From term 1 to term n there are n − 1 steps."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.006
+    type: mcq
+    kind: why
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo3]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 3
+    stem: "For 1 to 100, why do we get 50 pairs of 101?"
+    options: ["1 + 100, 2 + 99, 3 + 98, … each make 101", "101 is prime", "100 has 50 odd numbers", "There are 101 pairs of 50"]
+    answer: 0
+    explanation: "As one number goes up by 1 its partner goes down by 1."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.007
+    type: mcq
+    kind: transfer
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo2]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 2
+    stem: "Sunil saves ₹100 in the first week and ₹25 more each week than the week before. How much does he save in week 9?"
+    options: ["₹325", "₹300", "₹225", "₹900"]
+    answer: 1
+    explanation: "100 + 8 × 25 = 300."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.008
+    type: mcq
+    kind: transfer
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo3]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 3
+    stem: "A hall has 20 seats in the first row and 2 more in each row behind. How many seats are in 15 rows?"
+    options: ["48", "510", "600", "300"]
+    answer: 1
+    explanation: "15/2 × (40 + 14 × 2) = 510."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.009
+    type: mcq
+    kind: compute
+    partnerCheck: true
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo2]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 2
+    stem: "For 25, 22, 19, …, what is the 8th term?"
+    options: ["1", "4", "46", "7"]
+    answer: 1
+    explanation: "25 + 7 × (−3) = 4."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-10-maths.arithmetic-progression.010
+    type: mcq
+    kind: transfer
+    partnerCheck: true
+    outcomes: [mh-10-maths.ch03.arithmetic-progression.lo2]
+    notes: [note.math.mh10-arithmetic-progression]
+    references: ["ref.balbharati-std10-maths-en#ch03"]
+    difficulty: 3
+    stem: "Using the example fare (₹30 first km, ₹20 each after), a ride costs ₹170. How long was it?"
+    options: ["7 km", "8 km", "9 km", "6 km"]
+    answer: 1
+    explanation: "30 + (n − 1) × 20 = 170 gives n = 8."
+    origin: original
+    review: { status: draft }

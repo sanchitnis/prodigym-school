@@ -1,0 +1,135 @@
+id: qb.mh-8-maths
+title: "Class 8: Discount and Commission"
+questions:
+  - id: q.mh-8-maths.discount.001
+    type: mcq
+    kind: compute
+    outcomes: [mh-8-maths.ch09.discount.lo2]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 1
+    stem: "A shirt is marked ₹500 with 10% discount. What is the selling price?"
+    options: ["₹490", "₹450", "₹50", "₹550"]
+    answer: 1
+    explanation: "10% of 500 is 50, and 500 − 50 = 450."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.002
+    type: mcq
+    kind: compute
+    outcomes: [mh-8-maths.ch09.discount.lo2]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 2
+    stem: "A fan marked ₹1,200 is sold for ₹1,080. What is the discount percent?"
+    options: ["120%", "10%", "12%", "8%"]
+    answer: 1
+    explanation: "The discount is 120, and 120 / 1200 = 10%."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.003
+    type: mcq
+    kind: compute
+    outcomes: [mh-8-maths.ch09.discount.lo3]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 1
+    stem: "An agent gets 3% commission on a sale of ₹20,000. How much is that?"
+    options: ["₹60", "₹600", "₹6,000", "₹300"]
+    answer: 1
+    explanation: "20,000 × 3 / 100 = 600."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.004
+    type: mcq
+    kind: why
+    outcomes: [mh-8-maths.ch09.discount.lo1]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 2
+    stem: "On which price is a discount percentage calculated?"
+    options: ["Selling price", "Marked price", "Commission", "Profit"]
+    answer: 1
+    explanation: "The shop takes the percentage off the price on the label."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.005
+    type: mcq
+    kind: why
+    outcomes: [mh-8-maths.ch09.discount.lo2]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 3
+    stem: "Why is 10% off and then 10% off not the same as 20% off?"
+    options: ["The second 10% is of a smaller price", "Shops are not allowed to", "10 + 10 is not 20", "It is the same"]
+    answer: 0
+    explanation: "On ₹100: ₹90, then ₹81. A 20% discount would give ₹80."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.006
+    type: mcq
+    kind: why
+    outcomes: [mh-8-maths.ch09.discount.lo3]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 2
+    stem: "A farmer sells onions through an agent. Who pays the agent's commission out of the sale?"
+    options: ["The farmer gets the sale amount minus the commission", "The farmer gets more than the sale amount", "The onions cost less", "Nobody"]
+    answer: 0
+    explanation: "In this case the agent keeps their share and passes on the rest."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.007
+    type: mcq
+    kind: transfer
+    outcomes: [mh-8-maths.ch09.discount.lo2]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 2
+    stem: "Bag A: ₹800 with 25% off. Bag B: ₹800 with ₹150 off. Which is cheaper?"
+    options: ["A", "B", "Both cost the same", "Cannot tell"]
+    answer: 0
+    explanation: "A costs ₹600; B costs ₹650."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.008
+    type: mcq
+    kind: transfer
+    outcomes: [mh-8-maths.ch09.discount.lo2]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 3
+    stem: "After a 20% discount a cycle costs ₹3,200. What was the marked price?"
+    options: ["₹3,840", "₹4,000", "₹3,220", "₹2,560"]
+    answer: 1
+    explanation: "₹3,200 is 80% of the marked price, so the price is 3200 × 100 / 80."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.009
+    type: mcq
+    kind: compute
+    partnerCheck: true
+    outcomes: [mh-8-maths.ch09.discount.lo2]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 2
+    stem: "Shoes marked ₹900 are sold at 30% discount. What do you pay?"
+    options: ["₹870", "₹630", "₹270", "₹600"]
+    answer: 1
+    explanation: "900 − 270 = 630."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-8-maths.discount.010
+    type: mcq
+    kind: transfer
+    partnerCheck: true
+    outcomes: [mh-8-maths.ch09.discount.lo3]
+    notes: [note.math.mh8-discount]
+    references: ["ref.balbharati-std8-maths-en#ch09"]
+    difficulty: 2
+    stem: "An agent earns ₹750 at 5% commission. What was the value of the sale?"
+    options: ["₹3,750", "₹15,000", "₹7,500", "₹1,500"]
+    answer: 1
+    explanation: "5% of the sale is 750, so the sale is 750 × 20."
+    origin: original
+    review: { status: draft }

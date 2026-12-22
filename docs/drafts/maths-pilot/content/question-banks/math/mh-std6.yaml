@@ -1,0 +1,135 @@
+id: qb.mh-6-maths
+title: "Class 6: Ratio and Proportion"
+questions:
+  - id: q.mh-6-maths.ratio.001
+    type: mcq
+    kind: compute
+    outcomes: [mh-6-maths.ch07.ratio.lo2]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 1
+    stem: "Write 12:18 in its simplest form."
+    options: ["6:9", "2:3", "3:2", "4:6"]
+    answer: 1
+    explanation: "Divide both by 6."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.002
+    type: mcq
+    kind: compute
+    outcomes: [mh-6-maths.ch07.ratio.lo1]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 1
+    stem: "There are 3 red and 5 blue marbles. What is the ratio of red to blue?"
+    options: ["5:3", "3:8", "3:5", "5:8"]
+    answer: 2
+    explanation: "Red comes first: 3 to 5."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.003
+    type: mcq
+    kind: compute
+    outcomes: [mh-6-maths.ch07.ratio.lo3]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 2
+    stem: "5 notebooks cost ₹100. What do 8 notebooks cost?"
+    options: ["₹103", "₹160", "₹125", "₹800"]
+    answer: 1
+    explanation: "One notebook costs ₹20, so 8 cost ₹160."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.004
+    type: mcq
+    kind: why
+    outcomes: [mh-6-maths.ch07.ratio.lo2]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 2
+    stem: "Why is 4:6 the same ratio as 2:3?"
+    options: ["Both numbers were divided by 2", "2 was taken away from each", "4 and 6 are even", "They are not the same"]
+    answer: 0
+    explanation: "Dividing both parts by the same number keeps the comparison."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.005
+    type: mcq
+    kind: why
+    outcomes: [mh-6-maths.ch07.ratio.lo3]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 2
+    stem: "A sherbet uses 3 cups of water for 1 cup of syrup. Why does adding 1 cup of each change the taste?"
+    options: ["It does not", "The ratio becomes 4:2, which is 2:1, not 3:1", "There is more sherbet", "Syrup is heavier"]
+    answer: 1
+    explanation: "Equal additions change a ratio; equal multiplications do not."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.006
+    type: mcq
+    kind: why
+    outcomes: [mh-6-maths.ch07.ratio.lo1]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 2
+    stem: "Why can we not write the ratio of 20 cm to 1 m as 20:1?"
+    options: ["The units differ; 1 m is 100 cm", "20 is even", "Ratios cannot use length", "We can"]
+    answer: 0
+    explanation: "In the same unit it is 20:100 = 1:5."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.007
+    type: mcq
+    kind: transfer
+    outcomes: [mh-6-maths.ch07.ratio.lo3]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 2
+    stem: "A map uses 1 cm for 5 km. Two villages are 7 cm apart on the map. How far apart are they?"
+    options: ["12 km", "35 km", "5 km", "75 km"]
+    answer: 1
+    explanation: "7 times 5 km."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.008
+    type: mcq
+    kind: transfer
+    outcomes: [mh-6-maths.ch07.ratio.lo3]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 3
+    stem: "Cement and sand are mixed 1:4. A mason uses 12 pans of sand. How many pans of cement?"
+    options: ["3", "48", "8", "4"]
+    answer: 0
+    explanation: "12 is 4 × 3, so cement is 1 × 3."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.009
+    type: mcq
+    kind: compute
+    partnerCheck: true
+    outcomes: [mh-6-maths.ch07.ratio.lo2]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 2
+    stem: "What is the ratio of 40 paise to ₹2, in simplest form?"
+    options: ["20:1", "1:5", "40:2", "5:1"]
+    answer: 1
+    explanation: "₹2 is 200 paise, and 40:200 = 1:5."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-6-maths.ratio.010
+    type: mcq
+    kind: transfer
+    partnerCheck: true
+    outcomes: [mh-6-maths.ch07.ratio.lo3]
+    notes: [note.math.mh6-ratio]
+    references: ["ref.balbharati-std6-maths-en#ch07"]
+    difficulty: 2
+    stem: "6 litres of milk make 1 kg of paneer. How much milk makes 3 kg?"
+    options: ["9 litres", "18 litres", "2 litres", "12 litres"]
+    answer: 1
+    explanation: "Three times the paneer needs three times the milk."
+    origin: original
+    review: { status: draft }

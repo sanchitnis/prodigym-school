@@ -1,0 +1,135 @@
+id: qb.mh-5-maths
+title: "Class 5: Fractions"
+questions:
+  - id: q.mh-5-maths.fractions.001
+    type: mcq
+    kind: compute
+    outcomes: [mh-5-maths.ch05.fractions.lo1]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 1
+    stem: "Which fraction is equal to 1/3?"
+    options: ["2/6", "2/5", "3/6", "1/6"]
+    answer: 0
+    explanation: "Multiply top and bottom of 1/3 by 2 to get 2/6."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.002
+    type: mcq
+    kind: compute
+    outcomes: [mh-5-maths.ch05.fractions.lo2]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 1
+    stem: "Which is the biggest?"
+    options: ["1/6", "1/3", "1/9", "1/12"]
+    answer: 1
+    explanation: "For one part out of a whole, fewer parts means each part is bigger."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.003
+    type: mcq
+    kind: compute
+    outcomes: [mh-5-maths.ch05.fractions.lo3]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 2
+    stem: "2/7 + 3/7 = ?"
+    options: ["5/14", "5/7", "6/7", "1/7"]
+    answer: 1
+    explanation: "The pieces are sevenths in both, so add only the number of pieces."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.004
+    type: mcq
+    kind: why
+    outcomes: [mh-5-maths.ch05.fractions.lo1]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 2
+    stem: "Why is 2/4 the same as 1/2?"
+    options: ["2 and 4 are even numbers", "Each half is cut into 2, so we get twice as many pieces, each half as big", "We can add 1 to the top and 2 to the bottom of any fraction", "4 is bigger than 2"]
+    answer: 1
+    explanation: "Cutting every part again changes the count of pieces, not the amount."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.005
+    type: mcq
+    kind: why
+    outcomes: [mh-5-maths.ch05.fractions.lo3]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 2
+    stem: "Why is 1/4 + 1/4 not 2/8?"
+    options: ["The pieces are still quarters, so there are 2 quarters", "Eight is an even number", "We may never add fractions", "It is 2/8"]
+    answer: 0
+    explanation: "Adding pieces does not cut them smaller. 2/8 would be the same as just 1/4."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.006
+    type: mcq
+    kind: why
+    outcomes: [mh-5-maths.ch05.fractions.lo2]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 2
+    stem: "Ravi says 1/5 is more than 1/3 because 5 is more than 3. What is wrong?"
+    options: ["Nothing is wrong", "Cutting into 5 parts makes each part smaller than cutting into 3", "Fractions cannot be compared", "5 is not more than 3"]
+    answer: 1
+    explanation: "More equal parts of the same whole means smaller parts."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.007
+    type: mcq
+    kind: transfer
+    outcomes: [mh-5-maths.ch05.fractions.lo2]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 2
+    stem: "A farmer sowed 3/8 of a field on Monday and 1/4 on Tuesday. On which day was more sown?"
+    options: ["Monday", "Tuesday", "Both the same", "Cannot tell"]
+    answer: 0
+    explanation: "1/4 = 2/8, and 3/8 is more than 2/8."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.008
+    type: mcq
+    kind: transfer
+    outcomes: [mh-5-maths.ch05.fractions.lo3]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 3
+    stem: "A water tank is 7/10 full. 4/10 of the tank is used. How much of the tank still has water?"
+    options: ["11/10", "3/10", "3/0", "4/7"]
+    answer: 1
+    explanation: "7/10 − 4/10 = 3/10."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.009
+    type: mcq
+    kind: why
+    partnerCheck: true
+    outcomes: [mh-5-maths.ch05.fractions.lo1]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 2
+    stem: "Sita cuts a chikki into 3 pieces of different sizes and takes one. Can she say she took 1/3?"
+    options: ["Yes, there are 3 pieces", "No, the parts must be equal", "Yes, if she took the big one", "No, chikki cannot be a whole"]
+    answer: 1
+    explanation: "A fraction counts equal parts of a whole."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-5-maths.fractions.010
+    type: mcq
+    kind: transfer
+    partnerCheck: true
+    outcomes: [mh-5-maths.ch05.fractions.lo1]
+    notes: [note.math.mh5-fractions]
+    references: ["ref.balbharati-std5-maths-en#ch05"]
+    difficulty: 2
+    stem: "Asha ate 3/6 of a cake. Which is the same amount?"
+    options: ["1/3", "1/2", "2/3", "1/6"]
+    answer: 1
+    explanation: "Divide top and bottom of 3/6 by 3."
+    origin: original
+    review: { status: draft }

@@ -1,0 +1,135 @@
+id: qb.mh-7-maths
+title: "Class 7: Perimeter and Area"
+questions:
+  - id: q.mh-7-maths.perimeter-and-area.001
+    type: mcq
+    kind: compute
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo2]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 1
+    stem: "What is the perimeter of a rectangle 9 m long and 4 m wide?"
+    options: ["36 m", "13 m", "26 m", "18 m"]
+    answer: 2
+    explanation: "2 × (9 + 4) = 26 m."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.002
+    type: mcq
+    kind: compute
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo3]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 1
+    stem: "What is the area of a square of side 7 cm?"
+    options: ["28 sq cm", "49 sq cm", "14 sq cm", "49 cm"]
+    answer: 1
+    explanation: "7 × 7 = 49, measured in square cm."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.003
+    type: mcq
+    kind: compute
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo2]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 2
+    stem: "A square has a perimeter of 36 m. How long is one side?"
+    options: ["6 m", "9 m", "18 m", "12 m"]
+    answer: 1
+    explanation: "36 ÷ 4 = 9 m."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.004
+    type: mcq
+    kind: why
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo1]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 2
+    stem: "Which needs the area, not the perimeter?"
+    options: ["Putting a border on a saree", "Tiling a floor", "Fencing a field", "Running once round a ground"]
+    answer: 1
+    explanation: "Tiles cover the surface."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.005
+    type: mcq
+    kind: why
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo3]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 2
+    stem: "Two plots both have a perimeter of 20 m. Must they have the same area?"
+    options: ["Yes, always", "No: 5 × 5 has 25 sq m but 8 × 2 has 16 sq m", "Yes, if both are rectangles", "Area cannot be found"]
+    answer: 1
+    explanation: "The same boundary can hold different amounts of surface."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.006
+    type: mcq
+    kind: why
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo2]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 3
+    stem: "Both sides of a square are doubled. What happens to its perimeter and area?"
+    options: ["Both double", "Perimeter doubles, area becomes 4 times", "Both become 4 times", "Area doubles, perimeter stays"]
+    answer: 1
+    explanation: "Perimeter is 4 × side; area is side × side, so each side contributes a factor of 2."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.007
+    type: mcq
+    kind: transfer
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo3]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 3
+    stem: "A garden 10 m by 6 m has a 1 m wide path around it on the outside. What is the area of the path?"
+    options: ["17 sq m", "36 sq m", "60 sq m", "96 sq m"]
+    answer: 1
+    explanation: "Outer 12 × 8 = 96, inner 60, path 36 sq m."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.008
+    type: mcq
+    kind: transfer
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo3]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 2
+    stem: "Tiles of 1/4 sq m each cover a floor 5 m by 4 m. How many tiles are needed?"
+    options: ["5", "20", "80", "40"]
+    answer: 2
+    explanation: "The floor is 20 sq m, and each sq m takes 4 tiles."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.009
+    type: mcq
+    kind: compute
+    partnerCheck: true
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo3]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 2
+    stem: "A room is 6 m by 5 m. What is its area?"
+    options: ["22 sq m", "30 sq m", "11 sq m", "30 m"]
+    answer: 1
+    explanation: "6 × 5 = 30 sq m."
+    origin: original
+    review: { status: draft }
+  - id: q.mh-7-maths.perimeter-and-area.010
+    type: mcq
+    kind: transfer
+    partnerCheck: true
+    outcomes: [mh-7-maths.ch12.perimeter-and-area.lo2]
+    notes: [note.math.mh7-perimeter-and-area]
+    references: ["ref.balbharati-std7-maths-en#ch12"]
+    difficulty: 2
+    stem: "How much wire is needed for 3 rounds of fencing around a square field of side 20 m?"
+    options: ["80 m", "240 m", "400 m", "60 m"]
+    answer: 1
+    explanation: "One round is 80 m, so three rounds are 240 m."
+    origin: original
+    review: { status: draft }

@@ -1,0 +1,27 @@
+# Layer 1 reference. Chapter list read from the book's contents page on 2026-12-22.
+# The PDF is listed in library/textbooks.yaml and is not committed.
+id: ref.balbharati-std10-maths-en
+title: "Mathematics Part I (Algebra), Standard X (English medium)"
+kind: textbook
+publisher: "Maharashtra State Bureau of Textbook Production and Curriculum Research (Balbharati)"
+sourceUrl: https://books.ebalbharati.in
+licence: "© Maharashtra State Bureau of Textbook Production and Curriculum Research. Link out only; text not reproduced."
+units:
+  - key: ch01
+    heading: "Chapter 1: Linear Equations in Two Variables"
+    text: null
+  - key: ch02
+    heading: "Chapter 2: Quadratic Equations"
+    text: null
+  - key: ch03
+    heading: "Chapter 3: Arithmetic Progression"
+    text: null
+  - key: ch04
+    heading: "Chapter 4: Financial Planning"
+    text: null
+  - key: ch05
+    heading: "Chapter 5: Probability"
+    text: null
+  - key: ch06
+    heading: "Chapter 6: Statistics"
+    text: null

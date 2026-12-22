@@ -1,0 +1,54 @@
+# Layer 1 reference. Chapter list read from the book's contents page on 2026-12-22.
+# The PDF is listed in library/textbooks.yaml and is not committed.
+id: ref.balbharati-std7-maths-en
+title: "Mathematics, Standard VII (English medium)"
+kind: textbook
+publisher: "Maharashtra State Bureau of Textbook Production and Curriculum Research (Balbharati)"
+sourceUrl: https://books.ebalbharati.in
+licence: "© Maharashtra State Bureau of Textbook Production and Curriculum Research. Link out only; text not reproduced."
+units:
+  - key: ch01
+    heading: "Chapter 1: Geometrical Constructions"
+    text: null
+  - key: ch02
+    heading: "Chapter 2: Multiplication and Division of Integers"
+    text: null
+  - key: ch03
+    heading: "Chapter 3: HCF and LCM"
+    text: null
+  - key: ch04
+    heading: "Chapter 4: Angles and Pairs of Angles"
+    text: null
+  - key: ch05
+    heading: "Chapter 5: Operations on Rational Numbers"
+    text: null
+  - key: ch06
+    heading: "Chapter 6: Indices"
+    text: null
+  - key: ch07
+    heading: "Chapter 7: Joint Bar Graph"
+    text: null
+  - key: ch08
+    heading: "Chapter 8: Algebraic Expressions and Operations on them"
+    text: null
+  - key: ch09
+    heading: "Chapter 9: Direct Proportion and Inverse Proportion"
+    text: null
+  - key: ch10
+    heading: "Chapter 10: Banks and Simple Interest"
+    text: null
+  - key: ch11
+    heading: "Chapter 11: Circle"
+    text: null
+  - key: ch12
+    heading: "Chapter 12: Perimeter and Area"
+    text: null
+  - key: ch13
+    heading: "Chapter 13: Pythagoras' Theorem"
+    text: null
+  - key: ch14
+    heading: "Chapter 14: Algebraic Formulae: Expansion of Squares"
+    text: null
+  - key: ch15
+    heading: "Chapter 15: Statistics"
+    text: null
